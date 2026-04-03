@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+  <title>Battle Run</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@500;600;700&family=Bungee&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app-shell">
+    <section class="screen screen-active" id="introScreen">
+      <div class="hero-card">
+        <p class="eyebrow">Mobile-Friendly Side Runner</p>
+        <h1>Battle Run</h1>
+        <p class="hero-copy">
+          Enter your name and jump into an arcade platform game with a tactical battleground vibe.
+        </p>
+        <form id="playerForm" class="player-form">
+          <label for="playerName">Player name</label>
+          <input id="playerName" name="playerName" type="text" maxlength="14" placeholder="Enter your nickname" autocomplete="off" required>
+          <button type="submit" class="primary-btn">Start Mission</button>
+        </form>
+        <p class="legal-note">
+          This build uses original visuals and sound effects inspired by arcade platformers and battleground themes, not copied game assets.
+        </p>
+      </div>
+    </section>
+
+    <section class="screen" id="gameScreen">
+      <header class="hud">
+        <div class="hud-pill">Player: <span id="hudName">Guest</span></div>
+        <div class="hud-pill">Score: <span id="hudScore">0</span></div>
+        <div class="hud-pill">Health: <span id="hudHealth">3</span></div>
+      </header>
+
+      <div class="game-frame">
+        <canvas id="gameCanvas" width="960" height="540" aria-label="Platform game canvas"></canvas>
+
+        <div class="touch-controls" aria-label="Game controls">
+          <button class="control-btn" data-control="left">Left</button>
+          <button class="control-btn" data-control="jump">Jump</button>
+          <button class="control-btn" data-control="right">Right</button>
+        </div>
+
+        <div class="helper-bar">
+          <span>Touch or use arrow keys to move.</span>
+          <span>Space / Tap Jump to leap.</span>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
